@@ -1,0 +1,4 @@
+f38f960abbd1f6bb6db00fabe5d757d7dc33db437904403443b2e4651c1179dd  Vikunja-1.0.0-beta.3-zh-arm64-v8a.apk
+f91356e10fc1122fc0971017e9e531adcf6ab5ba14242dc549ac45ed17320c1e  Vikunja-1.0.0-beta.3-zh-armeabi-v7a.apk
+572d9586181be3bab8129f024305f977dded8d91a574d82067a0141aa6a2a4d5  Vikunja-1.0.0-beta.3-zh-universal.apk
+494840df5b15bebb39822453227f593be3d98ffd7302340f97e69fa9411a20a9  Vikunja-1.0.0-beta.3-zh-x86_64.apk
